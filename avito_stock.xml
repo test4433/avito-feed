@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<items date="2026-12-07T15:58:44" formatVersion="1">
+<items date="2026-12-07T16:10:03" formatVersion="1">
   <item><id>R0226</id><stock>0</stock></item>
   <item><id>4373300</id><stock>0</stock></item>
   <item><id>4379000</id><stock>0</stock></item>
@@ -1027,8 +1027,6 @@
   <item><id>T743366</id><stock>11</stock></item>
   <item><id>T743369</id><stock>11</stock></item>
   <item><id>T743371</id><stock>11</stock></item>
-  <item><id>TS78015</id><stock>11</stock></item>
-  <item><id>TS78073</id><stock>11</stock></item>
   <item><id>16100120145</id><stock>11</stock></item>
   <item><id>16111570146</id><stock>11</stock></item>
   <item><id>16111570190</id><stock>11</stock></item>
@@ -1041,7 +1039,8 @@
   <item><id>16100120089</id><stock>11</stock></item>
   <item><id>3779030600</id><stock>11</stock></item>
   <item><id>CTS296359</id><stock>11</stock></item>
-  <item><id>3220015699</id><stock>11</stock></item>
+  <item><id>TS78015</id><stock>11</stock></item>
+  <item><id>TS78073</id><stock>11</stock></item>
   <item><id>16113830137</id><stock>11</stock></item>
   <item><id>16113830110</id><stock>11</stock></item>
   <item><id>16119470058</id><stock>11</stock></item>
@@ -1049,11 +1048,13 @@
   <item><id>T743703</id><stock>11</stock></item>
   <item><id>16113500000</id><stock>11</stock></item>
   <item><id>16113270000</id><stock>11</stock></item>
+  <item><id>3220015699</id><stock>11</stock></item>
   <item><id>3220011584</id><stock>12</stock></item>
+  <item><id>T731461</id><stock>12</stock></item>
   <item><id>T742970</id><stock>12</stock></item>
+  <item><id>TS77956</id><stock>12</stock></item>
   <item><id>1033606</id><stock>12</stock></item>
   <item><id>P200014A</id><stock>12</stock></item>
-  <item><id>T731461</id><stock>12</stock></item>
   <item><id>3150022A</id><stock>12</stock></item>
   <item><id>366617336</id><stock>12</stock></item>
   <item><id>3110026</id><stock>12</stock></item>
@@ -1069,16 +1070,15 @@
   <item><id>4377400</id><stock>13</stock></item>
   <item><id>4373100</id><stock>13</stock></item>
   <item><id>F4952</id><stock>13</stock></item>
-  <item><id>T730601</id><stock>13</stock></item>
   <item><id>221008454</id><stock>13</stock></item>
   <item><id>TS78000</id><stock>13</stock></item>
-  <item><id>TS78132</id><stock>13</stock></item>
+  <item><id>T730601</id><stock>13</stock></item>
   <item><id>3571030600</id><stock>13</stock></item>
   <item><id>5809400</id><stock>13</stock></item>
   <item><id>5809500</id><stock>13</stock></item>
-  <item><id>3220015713</id><stock>13</stock></item>
+  <item><id>TS78132</id><stock>13</stock></item>
   <item><id>16119470361</id><stock>13</stock></item>
-  <item><id>221013387</id><stock>14</stock></item>
+  <item><id>3220015713</id><stock>13</stock></item>
   <item><id>221008447</id><stock>14</stock></item>
   <item><id>0348160</id><stock>14</stock></item>
   <item><id>F8387</id><stock>14</stock></item>
@@ -1087,6 +1087,7 @@
   <item><id>3151029</id><stock>14</stock></item>
   <item><id>3150091</id><stock>14</stock></item>
   <item><id>E4522</id><stock>14</stock></item>
+  <item><id>221013387</id><stock>14</stock></item>
   <item><id>221018204A</id><stock>14</stock></item>
   <item><id>TS72204A</id><stock>14</stock></item>
   <item><id>T743131</id><stock>14</stock></item>
@@ -1132,15 +1133,15 @@
   <item><id>4387900</id><stock>15</stock></item>
   <item><id>T732269A</id><stock>15</stock></item>
   <item><id>4280500</id><stock>15</stock></item>
-  <item><id>650855530</id><stock>15</stock></item>
-  <item><id>CTS280521</id><stock>15</stock></item>
-  <item><id>CTS280610</id><stock>15</stock></item>
-  <item><id>221008441</id><stock>15</stock></item>
   <item><id>YSS360R1815</id><stock>15</stock></item>
   <item><id>R8483</id><stock>15</stock></item>
   <item><id>R8485</id><stock>15</stock></item>
   <item><id>1032350</id><stock>15</stock></item>
   <item><id>4401200</id><stock>15</stock></item>
+  <item><id>650855530</id><stock>15</stock></item>
+  <item><id>CTS280521</id><stock>15</stock></item>
+  <item><id>CTS280610</id><stock>15</stock></item>
+  <item><id>221008441</id><stock>15</stock></item>
   <item><id>0348166</id><stock>15</stock></item>
   <item><id>0348117</id><stock>15</stock></item>
   <item><id>R2382</id><stock>15</stock></item>
@@ -1163,7 +1164,6 @@
   <item><id>TS72270</id><stock>16</stock></item>
   <item><id>YSS360R2012</id><stock>16</stock></item>
   <item><id>3840037091</id><stock>16</stock></item>
-  <item><id>TS77956</id><stock>16</stock></item>
   <item><id>TS78054</id><stock>16</stock></item>
   <item><id>1035202</id><stock>16</stock></item>
   <item><id>1035052</id><stock>16</stock></item>
@@ -1971,8 +1971,8 @@
   <item><id>4402200</id><stock>40</stock></item>
   <item><id>4401600</id><stock>40</stock></item>
   <item><id>3319030506</id><stock>40</stock></item>
-  <item><id>3220011593</id><stock>40</stock></item>
   <item><id>TS77924</id><stock>40</stock></item>
+  <item><id>3220011593</id><stock>40</stock></item>
   <item><id>T743141</id><stock>40</stock></item>
   <item><id>TS78091</id><stock>40</stock></item>
   <item><id>YSS360R1902</id><stock>40</stock></item>
@@ -2491,9 +2491,9 @@
   <item><id>1330004cmp</id><stock>12</stock></item>
   <item><id>1330012cmp</id><stock>12</stock></item>
   <item><id>ъ1000016889cmp</id><stock>12</stock></item>
+  <item><id>TTS73332</id><stock>12</stock></item>
   <item><id>B1NEB61Y</id><stock>12</stock></item>
   <item><id>B1NEB57Y</id><stock>12</stock></item>
-  <item><id>TTS73332</id><stock>12</stock></item>
   <item><id>TTS089537</id><stock>12</stock></item>
   <item><id>1410018</id><stock>12</stock></item>
   <item><id>622710609</id><stock>12</stock></item>
@@ -2501,12 +2501,12 @@
   <item><id>Х0000033997cmp</id><stock>13</stock></item>
   <item><id>Х0000026336cmp</id><stock>13</stock></item>
   <item><id>3220005404</id><stock>13</stock></item>
+  <item><id>ъ1000024883cmp</id><stock>13</stock></item>
+  <item><id>TTS73361</id><stock>13</stock></item>
   <item><id>4430005</id><stock>13</stock></item>
   <item><id>4100001724</id><stock>13</stock></item>
-  <item><id>TTS73361</id><stock>13</stock></item>
-  <item><id>ъ1000024883cmp</id><stock>13</stock></item>
-  <item><id>2629038603</id><stock>13</stock></item>
   <item><id>11221020481cmp</id><stock>13</stock></item>
+  <item><id>2629038603</id><stock>13</stock></item>
   <item><id>STS160273</id><stock>13</stock></item>
   <item><id>679920914</id><stock>14</stock></item>
   <item><id>7410003</id><stock>14</stock></item>
@@ -2794,14 +2794,4 @@
   <item><id>1440872962</id><stock>40</stock></item>
   <item><id>B1NEB04Y</id><stock>40</stock></item>
   <item><id>348336513</id><stock>40</stock></item>
-  <item><id>04282500000</id><stock>0</stock></item>
-  <item><id>1036795</id><stock>0</stock></item>
-  <item><id>3003657</id><stock>0</stock></item>
-  <item><id>4371300</id><stock>0</stock></item>
-  <item><id>4385100</id><stock>0</stock></item>
-  <item><id>CTS164401</id><stock>0</stock></item>
-  <item><id>R0826A</id><stock>0</stock></item>
-  <item><id>TTS72586</id><stock>0</stock></item>
-  <item><id>YSRF10R1802</id><stock>0</stock></item>
-  <item><id>YSS500R1814</id><stock>0</stock></item>
 </items>
