@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<items date="2026-12-09T05:40:14" formatVersion="1">
+<items date="2026-12-09T06:59:54" formatVersion="1">
   <item><id>R0226</id><stock>0</stock></item>
   <item><id>4373300</id><stock>0</stock></item>
   <item><id>4379000</id><stock>0</stock></item>
@@ -822,6 +822,7 @@
   <item><id>1032104</id><stock>7</stock></item>
   <item><id>1032105</id><stock>7</stock></item>
   <item><id>JSGS46A</id><stock>7</stock></item>
+  <item><id>JSGS17</id><stock>7</stock></item>
   <item><id>03150030000</id><stock>7</stock></item>
   <item><id>4279000</id><stock>7</stock></item>
   <item><id>4280300</id><stock>7</stock></item>
@@ -1268,7 +1269,6 @@
   <item><id>16111570114</id><stock>21</stock></item>
   <item><id>16111570140</id><stock>21</stock></item>
   <item><id>LDTYWRXHP003</id><stock>21</stock></item>
-  <item><id>3151041</id><stock>22</stock></item>
   <item><id>3110093</id><stock>22</stock></item>
   <item><id>CTS280609</id><stock>22</stock></item>
   <item><id>T731468A</id><stock>22</stock></item>
@@ -1355,6 +1355,7 @@
   <item><id>T743391A</id><stock>25</stock></item>
   <item><id>16113830144</id><stock>25</stock></item>
   <item><id>3151016</id><stock>26</stock></item>
+  <item><id>3151041</id><stock>26</stock></item>
   <item><id>355816430A</id><stock>26</stock></item>
   <item><id>4370000</id><stock>26</stock></item>
   <item><id>R1583</id><stock>26</stock></item>
@@ -1623,7 +1624,6 @@
   <item><id>T742940</id><stock>40</stock></item>
   <item><id>T742975</id><stock>40</stock></item>
   <item><id>TS77969</id><stock>40</stock></item>
-  <item><id>TS78036</id><stock>40</stock></item>
   <item><id>3691030600</id><stock>40</stock></item>
   <item><id>16114190000</id><stock>40</stock></item>
   <item><id>221004310</id><stock>40</stock></item>
@@ -1653,6 +1653,7 @@
   <item><id>03150010000</id><stock>40</stock></item>
   <item><id>YSS360R2201A</id><stock>40</stock></item>
   <item><id>T743184</id><stock>40</stock></item>
+  <item><id>TS78036</id><stock>40</stock></item>
   <item><id>3439037038</id><stock>40</stock></item>
   <item><id>5902500</id><stock>40</stock></item>
   <item><id>3220007428</id><stock>40</stock></item>
@@ -2457,6 +2458,7 @@
   <item><id>ъ1000017696cmp</id><stock>8</stock></item>
   <item><id>3120006861</id><stock>8</stock></item>
   <item><id>285798712</id><stock>8</stock></item>
+  <item><id>04281530000</id><stock>8</stock></item>
   <item><id>TTS236849</id><stock>9</stock></item>
   <item><id>1450003</id><stock>9</stock></item>
   <item><id>3251006</id><stock>9</stock></item>
@@ -2502,6 +2504,7 @@
   <item><id>3250015</id><stock>11</stock></item>
   <item><id>361972647</id><stock>11</stock></item>
   <item><id>3003567</id><stock>11</stock></item>
+  <item><id>0455044</id><stock>11</stock></item>
   <item><id>683606</id><stock>11</stock></item>
   <item><id>7410009</id><stock>11</stock></item>
   <item><id>TTS72823</id><stock>11</stock></item>
@@ -2516,7 +2519,9 @@
   <item><id>7410011</id><stock>11</stock></item>
   <item><id>231003079</id><stock>11</stock></item>
   <item><id>STS222273</id><stock>11</stock></item>
+  <item><id>TS72051</id><stock>11</stock></item>
   <item><id>TTS73781</id><stock>11</stock></item>
+  <item><id>04281510000</id><stock>11</stock></item>
   <item><id>112260-33</id><stock>11</stock></item>
   <item><id>U1152011PLX</id><stock>11</stock></item>
   <item><id>U6247052PLX</id><stock>11</stock></item>
@@ -2543,6 +2548,7 @@
   <item><id>0259002893cmp</id><stock>12</stock></item>
   <item><id>1440872350</id><stock>12</stock></item>
   <item><id>STS160273</id><stock>13</stock></item>
+  <item><id>0455046</id><stock>13</stock></item>
   <item><id>Х0000026336cmp</id><stock>13</stock></item>
   <item><id>3220005404</id><stock>13</stock></item>
   <item><id>Х0000033997cmp</id><stock>13</stock></item>
@@ -2598,6 +2604,7 @@
   <item><id>ъ1000030113cmp</id><stock>19</stock></item>
   <item><id>3120003488</id><stock>19</stock></item>
   <item><id>YSRF19CR1604</id><stock>19</stock></item>
+  <item><id>04281730000</id><stock>19</stock></item>
   <item><id>1210012</id><stock>19</stock></item>
   <item><id>1330006cmp</id><stock>19</stock></item>
   <item><id>TTS74575</id><stock>19</stock></item>
